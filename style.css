@@ -1,0 +1,73 @@
+body {
+font-family: Arial, sans-serif;
+background: #211200;
+}
+
+.container {width: 400px;
+margin: 50px auto;
+background: #f3eae0;
+padding: 25px;
+border-radius: 20px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+text-align: center;
+}
+
+.form-group {
+margin-bottom: 8px;
+}
+
+input, select {
+width: 100%;
+padding: 8px;
+margin-top: 5px;
+}
+
+button {
+width: 100%;
+padding: 10px;
+background: #493d21ed;
+color: white;
+border: none;
+cursor: pointer;
+border-radius: 20px;
+margin-top: 20px;
+}
+
+button:hover {
+background: #211200;
+}
+
+.error {
+color: rgb(255, 0, 0);
+font-size: 12px;
+}
+
+#strengthBar {
+height: 5px;
+width: 0%;
+background: red;
+margin-top: 5px;
+transition: 0.3s;
+}
+
+#strengthText {
+font-size: 12px;
+margin-top: 5px;
+}
+
+.group-box {
+border: 1px solid #ccc;
+padding: 15px;
+border-radius: 20px;
+margin-top: 15px;
+background: #e0cfbb; 
+}
+
+.group-box h3 {
+margin-top: 0;
+margin-bottom: 10px;
+font-size: 16px;
+}
